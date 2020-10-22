@@ -11,7 +11,7 @@ You can find more about ac [Here](https://github.com/seamuskills/rpg-combat-dura
 ### weapon
 This attribute is the enemy's weapon.
 
-More in weapons soon! (to do: make weapons page)
+More on weapons soon! (to do: make weapons page)
 ### name
 Name is the enemy that is used during combat.
 ### coins
