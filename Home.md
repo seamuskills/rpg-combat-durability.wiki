@@ -1,4 +1,7 @@
 Welcome to the rpg-combat-durability wiki!
 
-This game has some things it doesn't show you so I hope to clear some of that here!
- -(such as how the ac system works/what enemies have which ac.)
+this is where you can find the ins and outs of everything in the game, from weapons to food!
+
+everything you find here will be up-to-date
+
+so if you have a question about how something works, browse this wiki than ask if not answered!
