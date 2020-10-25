@@ -13,3 +13,5 @@ this is how much it costs to purchase the food.
 perc is a boolean value that pertains to if the food hp is a percentage or not.
 
 e.g. steak will heal 100% despite its hp being 100 because its perc value is True.
+### cfood
+cfodo is an attribute only  raw foods have. It pertains to which food it turns into when cooked.
